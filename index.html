@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>マイメモアプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>マイメモアプリ</h1>
+
+  <input
+  type="text"
+  id="memoInput"
+  placeholder="メモを入力"
+  onkeydown="if (event.key === 'Enter') addMemo()"
+>
+
+  <button onclick="addMemo()">メモを追加</button>
+
+  <h2>メモ一覧</h2>
+  <ul id="memoList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
